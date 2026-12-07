@@ -40,6 +40,6 @@ for(let repeat=1;repeat<=3;repeat++){
   }
   await context.close();
 }
-fs.writeFileSync('../../evidence/browser-timings.json',JSON.stringify({scope:'Login submit to painted canvas (includes authentication); overlay image decoded plus two frames; PDF event initiation',samples:results},null,2));
+fs.writeFileSync('../../medsync/workspace/evidence/browser-timings.json',JSON.stringify({scope:'Login submit to painted canvas (includes authentication); overlay image decoded plus two frames; PDF event initiation',samples:results},null,2));
 console.log(JSON.stringify(results));
 await browser.close();
